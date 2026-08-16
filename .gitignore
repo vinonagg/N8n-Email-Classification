@@ -1,0 +1,15 @@
+.env
+.env.*
+*.env
+credentials.json
+credentials*.json
+secrets.json
+*secret*
+*secrets*
+*token*
+*tokens*
+*credential*
+*credentials*
+claude_desktop_config.json
+.DS_Store
+node_modules/
